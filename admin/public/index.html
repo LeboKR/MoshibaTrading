@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <title>Document</title>
+</head>
+<body class = "font-onest subpixel-antialiased relative scroll-smooth m-0 p-0">
+    <div class = "fixed top-0 left-0 w-full h-20 flex flex-col items-center px-8">
+        <h1 class = "text-4xl font-bold leading-fit">Hello Mr Makopo!</h1>
+        <h2>Welcome to the Admin Dashboard</h2>
+        <p>Here you can manage the website content and settings.</p>
+    </div>
+    <section id = "uploadPictures" class = "flex flex-col gap-4">
+        <h3>Upload your website pictures below</h3>
+        <form action = "/upload" method = "POST" enctype = "multipart/form-data">
+            <input placeholder="Choose an image" type = "file" name = "image" accept = "image/*">
+            <button type = "submit">Upload</button>
+    </section>
+</body>
+</html>
